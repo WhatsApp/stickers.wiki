@@ -1,6 +1,6 @@
 Hello Developers,
 
-Thank you for your interest in creating stickers for WhatsApp. Here are the announcements that are important for you to know.
+Thank you for your interest in creating stickers for WhatsApp. Here are some important things for you to know.
 
 ## August 30, 2019,
 We are trying to improve the experience for stickers apps for Android. The communication between sticker apps and WhatsApp on Android relied on ContentProvider. There have been some problems with ContentProvider not being accessible in some phones, e.g. Samsung, Asus, especially during battery saving mode. There also have been issues around slow loading in stickers. As such, WhatsApp is caching stickers when user add them as opposed to fetching from sticker apps when user open sticker picker. This will speed up the loading process and alleviate the ContentProvider problem. 
