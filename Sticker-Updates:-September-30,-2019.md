@@ -6,4 +6,4 @@ We’ve been working to improve the experience for stickers apps for Android. Un
 
 We have pushed an update to the Android version of the sample app. This update added "image_data_version" as a new field. You can notify changes of content by updating the "image_data_version" value, and WhatsApp will then re-cache your stickers. Please see https://github.com/WhatsApp/stickers/blob/master/Android/README.md#modifying-the-contentsjson-file for more details.
 
-We’re constantly pushing updates to this repo to improve the experience. We encourage you to get the latest updates from our repo from time to time to ensure the best experience for your app. 
+We’re constantly pushing updates to this repo to improve the experience. We encourage you to get the latest updates from our repo from time to time to ensure the best experience for your app. You can also subscribe notifications from our releases as we will push a new release when the changes is important enough.
