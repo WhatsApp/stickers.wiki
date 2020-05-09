@@ -1,0 +1,3 @@
+Hi, In the past, we have been making emoji associated with each sticker optional. As we develop better user experience for users. We realized that it is important that each sticker has at least one emoji associated with it. I have just made it a requirement for each sticker to be associated with at least one emoji, you can specify 3 at the most. Please help us improve user experience of stickers on WhatsApp
+
+And as always, thank you for your contribution to the WhatsApp sticker experience!
