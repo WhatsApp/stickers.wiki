@@ -10,6 +10,7 @@ Android: https://github.com/WhatsApp/stickers/blob/master/Android/README.md#modi
 iOS: https://github.com/WhatsApp/stickers/blob/master/iOS/README.md#modifying-the-sticker_packswasticker-file
 
 Please use these emojis to tag:
+
 Love
 
 ❤, 😍, 😘, 💕, 😻, 💑, 👩‍❤‍👩, 👨‍❤‍👨, 💏, 👩‍❤‍💋‍👩, 👨‍❤‍💋‍👨, 🧡, 💛, 💚, 💙, 💜, 🖤, 💔, ❣, 💞, 💓, 💗, 💖, 💘, 💝, 💟, ♥, 💌, 💋, 👩‍❤️‍💋‍👩, 👨‍❤️‍💋‍👨, 👩‍❤️‍👨, 👩‍❤️‍👩, 👨‍❤️‍👨, 👩‍❤️‍💋‍👨, 👬, 👭, 👫, 🥰, 😚, 😙, 👄, 🌹, 😽, ❣️, ❤️
