@@ -9,4 +9,29 @@ To see how you can tag your emojis, visit
 Android: https://github.com/WhatsApp/stickers/blob/master/Android/README.md#modifying-the-contentsjson-file 
 iOS: https://github.com/WhatsApp/stickers/blob/master/iOS/README.md#modifying-the-sticker_packswasticker-file
 
+Please use these emojis to tag:
+Love
+
+❤, 😍, 😘, 💕, 😻, 💑, 👩‍❤‍👩, 👨‍❤‍👨, 💏, 👩‍❤‍💋‍👩, 👨‍❤‍💋‍👨, 🧡, 💛, 💚, 💙, 💜, 🖤, 💔, ❣, 💞, 💓, 💗, 💖, 💘, 💝, 💟, ♥, 💌, 💋, 👩‍❤️‍💋‍👩, 👨‍❤️‍💋‍👨, 👩‍❤️‍👨, 👩‍❤️‍👩, 👨‍❤️‍👨, 👩‍❤️‍💋‍👨, 👬, 👭, 👫, 🥰, 😚, 😙, 👄, 🌹, 😽, ❣️, ❤️
+
+Happy
+
+😀, 😃, 😄, 😁, 😆, 😅, 😂, 🤣, 🙂, 😛, 😝, 😜, 🤪, 🤗, 😺, 😸, 😹, ☺, 😌, 😉, 🤗, 😊,
+
+Sad
+
+☹, 😣, 😖, 😫, 😩, 😢, 😭, 😞, 😔, 😟, 😕, 😤, 😠, 😥, 😰, 😨, 😿, 😾, 😓, 🙍‍♂, 🙍‍♀, 💔, 🙁, 🥺, 🤕, ☔️, ⛈, 🌩, 🌧,
+
+Angry
+
+😯, 😦, 😧, 😮, 😲, 🙀, 😱, 🤯, 😳, ❗, ❕, 🤭, 🤬, 😡, 😠, 🙄, 👿, 😾, 😤, 💢, 👺, 🗯️, 😒, 🥵
+
+Greet
+
+👋
+
+Celebrate
+
+🎊, 🎉, 🎁, 🎈, 👯‍♂️, 👯, 👯‍♀️, 💃, 🕺, 🔥, ⭐️, ✨, 💫, 🎇, 🎆, 🍻, 🥂, 🍾, 🎂, 🍰
+
 Thank you.
